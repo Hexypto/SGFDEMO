@@ -1,0 +1,774 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SGF - Spice Grill Flame | Premium Vegetarian Soya Chaap & Grill Restaurant, Gurgaon</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Indulge in Gurgaon's finest 100% vegetarian Soya Chaap, Flame Grills, and rich North Indian delicacies at SGF Spice Grill Flame. Premium dining experience.">
+  <meta name="keywords" content="SGF, Spice Grill Flame, Gurgaon, Sector 102, Soya Chaap, Malai Chaap, Vegetarian Restaurant, North Indian Food, Family Restaurant, Food Delivery">
+  <meta name="author" content="SGF Spice Grill Flame">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SGF - Spice Grill Flame | Premium Soya Chaap & Grills">
+  <meta property="og:description" content="Experience the finest soya chaaps and clay-oven delicacies at Gurgaon's premium 100% vegetarian restaurant.">
+  <meta property="og:image" content="assets/signature_grill.png">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpg" href="assets/logo.jpg">
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header class="header" id="header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo-container" id="logoLink">
+        <img src="assets/logo.jpg" alt="SGF Logo" class="brand-logo" id="brandLogoImg">
+        <div class="brand-name" id="brandNameText">
+          SGF
+          <span>Spice Grill Flame</span>
+        </div>
+        <div class="header-veg-badge" title="100% Pure Vegetarian" style="display: flex; align-items: center; margin-left: 6px;">
+          <svg class="veg-symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="20" height="20" style="flex-shrink: 0;">
+            <rect x="2" y="2" width="20" height="20" rx="3" fill="none" stroke="#27ae60" stroke-width="2.5"/>
+            <circle cx="12" cy="12" r="5" fill="#27ae60"/>
+          </svg>
+        </div>
+      </a>
+      
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home" class="nav-link active" id="navHome">Home</a>
+        <a href="#about" class="nav-link" id="navAbout">About Us</a>
+        <a href="#menu" class="nav-link" id="navMenuBtn">Signature Menu</a>
+        <a href="#testimonials" class="nav-link" id="navTestimonials">Reviews</a>
+        <a href="#faq" class="nav-link" id="navFaq">FAQs</a>
+        <a href="#reservation" class="nav-link" id="navReserve">Book Table</a>
+        <!-- Mobile Actions -->
+        <div class="mobile-nav-actions" style="margin-top: 24px; display: flex; flex-direction: column; gap: 12px; width: 100%;">
+          <a href="https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon" target="_blank" class="btn btn-secondary" style="padding: 12px; font-size: 0.95rem; width: 100%; text-align: center; display: inline-flex; justify-content: center; align-items: center; gap: 8px;">
+            Order Online <i class="fa-solid fa-motorcycle"></i>
+          </a>
+          <a href="#reservation" class="btn btn-primary" onclick="document.getElementById('navMenu').classList.remove('open'); document.getElementById('mobileMenuBtn').classList.remove('open');" style="padding: 12px; font-size: 0.95rem; width: 100%; text-align: center; display: inline-flex; justify-content: center; align-items: center; gap: 8px;">
+            Book Table <i class="fa-solid fa-utensils"></i>
+          </a>
+        </div>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon" target="_blank" class="btn btn-secondary" id="headerOrderBtn" style="padding: 10px 20px; font-size: 0.9rem;">
+          Order Online <i class="fa-solid fa-motorcycle btn-icon"></i>
+        </a>
+        <a href="#reservation" class="btn btn-primary" id="headerReserveBtn" style="padding: 10px 20px; font-size: 0.9rem;">
+          Book Table <i class="fa-solid fa-utensils btn-icon"></i>
+        </a>
+      </div>
+      
+      <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Navigation Menu">
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+        <span class="burger-bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="hero-background">
+      <img src="assets/hero_chaap.png" alt="Sizzling Grills Background" class="hero-bg-img">
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="container hero-content">
+      <span class="hero-tagline" style="display: inline-flex; align-items: center; gap: 8px;">
+        <svg class="veg-symbol" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" style="flex-shrink: 0;">
+          <rect x="2" y="2" width="20" height="20" rx="3" fill="none" stroke="#27ae60" stroke-width="2.5"/>
+          <circle cx="12" cy="12" r="5" fill="#27ae60"/>
+        </svg>
+        100% Pure Vegetarian
+      </span>
+      <h1 class="hero-title text-gradient">Where Smoke<br>Meets Spice</h1>
+      <p class="hero-description">Experience Gurgaon's legendary flame-grilled soya specialities and artisanal tandoor appetizers, handcrafted to rich culinary perfection.</p>
+      
+      <div class="hero-cuisines" id="heroCuisines">
+        <span>Indian</span>
+        <span class="cuisine-dot"></span>
+        <span>Chinese</span>
+        <span class="cuisine-dot"></span>
+        <span>Barbeque</span>
+        <span class="cuisine-dot"></span>
+        <span>Continental</span>
+      </div>
+      
+      <div class="hero-btns">
+        <a href="#menu" class="btn btn-primary" id="heroMenuBtn">
+          Explore Menu <i class="fa-solid fa-arrow-right btn-icon"></i>
+        </a>
+        <a href="#reservation" class="btn btn-secondary" id="heroBookBtn">
+          Reserve a Table
+        </a>
+      </div>
+    </div>
+    
+    <!-- Floating Ambiance Badges -->
+    <div class="floating-badge floating-badge-1" id="badgeSoya">
+      <div class="badge-icon"><i class="fa-solid fa-leaf"></i></div>
+      <div class="badge-text">
+        <h4>100% Veg</h4>
+        <p>Soy & Paneer Experts</p>
+      </div>
+    </div>
+    
+    <div class="floating-badge floating-badge-2" id="badgeRating">
+      <div class="badge-icon"><i class="fa-solid fa-star"></i></div>
+      <div class="badge-text">
+        <h4>4.8+ Rating</h4>
+        <p>Loved by 50K+ Foodies</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us Section (Redesigned Asymmetrical Style) -->
+  <section class="section-padding" id="about">
+    <div class="container about-redesigned-grid">
+      
+      <!-- Left Column: Story & Narrative -->
+      <div class="about-story-col reveal">
+        <span class="section-badge">Our Legacy & Craft</span>
+        <h2 class="about-title-large">A Revolution in Soya Grilling</h2>
+        <p class="about-lead">Founded in 2012, SGF Spice Grill Flame set out to challenge the perception of vegetarian dining. We took the humble soybean and elevated it into a premium gourmet culinary art.</p>
+        <p class="about-body-text">Unlike generic chaap outlets that rely on maida fillers, our recipe features pure, high-protein soybean extract. Combined with heritage tandoor techniques, we ensure that every serving delivers that perfect smoky bite while keeping meals healthy and nutritious.</p>
+        
+        <!-- Legacy Statistics Row -->
+        <div class="about-stats-row">
+          <div class="stat-box">
+            <span class="stat-val">100+</span>
+            <span class="stat-lbl">Kitchens India-wide</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-val">25+</span>
+            <span class="stat-lbl">Chaap Varieties</span>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px;">
+          <a href="#reservation" class="btn btn-primary" id="aboutReserveBtn">
+            Book Experience <i class="fa-solid fa-bowl-food btn-icon"></i>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Right Column: Staggered Craft Cards Stack -->
+      <div class="about-cards-col reveal delay-1">
+        
+        <!-- Card 1 -->
+        <div class="craft-card" id="craftCardSoya">
+          <div class="craft-card-number">01</div>
+          <div class="craft-card-icon"><i class="fa-solid fa-seedling"></i></div>
+          <div class="craft-card-content">
+            <h3>100% Maida-Free Soya</h3>
+            <p>We source pure soybean extracts to create our chaaps, rejecting cheap dough fillers. A high-protein, nutritious meal for you and your family.</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="craft-card" id="craftCardFire">
+          <div class="craft-card-number">02</div>
+          <div class="craft-card-icon"><i class="fa-solid fa-fire"></i></div>
+          <div class="craft-card-content">
+            <h3>Active Charcoal Charcoal</h3>
+            <p>No electric grills. Every tikka and chaap is slow-charred inside authentic clay ovens, sealing in juices while creating a smoky tandoori perimeter.</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="craft-card" id="craftCardSpices">
+          <div class="craft-card-number">03</div>
+          <div class="craft-card-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+          <div class="craft-card-content">
+            <h3>Hand-Ground Spice Blends</h3>
+            <p>Our kitchen rejects pre-packaged spice bags. We roast and crush coriander, cardamom, and saffron seeds daily to create SGF's trademark flavor profile.</p>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Signature Menu Section -->
+  <section class="section-padding" id="menu">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Culinary Showcases</span>
+        <h2 class="section-title text-gradient">Our Signature Plates</h2>
+        <p class="section-subtitle">Browse through our curated menu segments, each item loaded with dynamic flavor blends and smoke profiles.</p>
+      </div>
+      
+      <!-- Filter Tabs -->
+      <div class="menu-tabs reveal delay-1" id="menuTabs">
+        <button class="menu-tab-btn active" data-filter="all"><i class="fa-solid fa-utensils"></i> All Items</button>
+        <button class="menu-tab-btn" data-filter="flame-grills"><i class="fa-solid fa-fire-burner"></i> Flame Grills</button>
+        <button class="menu-tab-btn" data-filter="soya-specialties"><i class="fa-solid fa-seedling"></i> Soya Specialities</button>
+        <button class="menu-tab-btn" data-filter="main-course"><i class="fa-solid fa-mortar-pestle"></i> Main Course</button>
+        <button class="menu-tab-btn" data-filter="desserts"><i class="fa-solid fa-ice-cream"></i> Desserts</button>
+      </div>
+      
+      <!-- Menu Grid -->
+      <div class="menu-grid reveal delay-2" id="menuGrid">
+        
+        <!-- Card 1 -->
+        <div class="menu-item-card" data-category="flame-grills" id="menuItemMalai">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Mild</span>
+                </div>
+                <h3 class="menu-item-title">Creamy Malai Chaap</h3>
+              </div>
+              <span class="menu-item-price">₹249</span>
+            </div>
+            <p class="menu-item-desc">Juicy soya chaap pieces slow-marinated in thick fresh cream, cashew-nut paste, green cardamom, and grilled to a tender golden glow.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.9 (240+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="menu-item-card" data-category="flame-grills" id="menuItemAfghani">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Medium</span>
+                </div>
+                <h3 class="menu-item-title">Smoky Afghani Chaap</h3>
+              </div>
+              <span class="menu-item-price">₹259</span>
+            </div>
+            <p class="menu-item-desc">Soya chunks marinated overnight in spices, garlic paste, and cream, charred over active coal with a heavy sprinkle of chatpata masala.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.8 (190+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="menu-item-card" data-category="flame-grills" id="menuItemAchari">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Spicy</span>
+                </div>
+                <h3 class="menu-item-title">Tangy Achari Chaap</h3>
+              </div>
+              <span class="menu-item-price">₹239</span>
+            </div>
+            <p class="menu-item-desc">For pickle lovers. Coated in a tangy mustard-oil pickling marinade (Achari Masala) and grilled for an explosion of zesty heat.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.7 (150+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="menu-item-card" data-category="main-course" id="menuItemMasalaGravy">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Spicy</span>
+                </div>
+                <h3 class="menu-item-title">Soya Chaap Masala Gravy</h3>
+              </div>
+              <span class="menu-item-price">₹289</span>
+            </div>
+            <p class="menu-item-desc">Our flagship main course. Grilled soya chaap rings simmered slowly in a rich, buttery, spiced tomato-onion gravy. Perfect with Butter Naan.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.9 (310+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="menu-item-card" data-category="main-course" id="menuItemPaneerTikka">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Medium</span>
+                </div>
+                <h3 class="menu-item-title">Paneer Tikka Butter Masala</h3>
+              </div>
+              <span class="menu-item-price">₹319</span>
+            </div>
+            <p class="menu-item-desc">Charred cottage cheese cubes, bell peppers, and onions sautéed in a velvety cream-rich tomato curry infused with aromatic dried fenugreek.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.8 (180+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="menu-item-card" data-category="soya-specialties" id="menuItemDietRoll">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Mild</span>
+                </div>
+                <h3 class="menu-item-title">SGF Special Diet Roll</h3>
+              </div>
+              <span class="menu-item-price">₹189</span>
+            </div>
+            <p class="menu-item-desc">A health-conscious wrap. High-protein boiled chaap tossed with grilled peppers, onions, fresh lemon juice, and folded in a whole wheat wrap.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.6 (120+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="menu-item-card" data-category="soya-specialties" id="menuItemKurkure">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                  <span class="badge-spicy">Spicy</span>
+                </div>
+                <h3 class="menu-item-title">Crunchy Kurkure Chaap</h3>
+              </div>
+              <span class="menu-item-price">₹229</span>
+            </div>
+            <p class="menu-item-desc">Breaded soya chaap sticks fried to ultra-crispy perfection, tossed with spicy seasoning and served with a tangy tandoori dipping sauce.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.7 (145+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="menu-item-card" data-category="desserts" id="menuItemShahi">
+          <div>
+            <div class="menu-item-top">
+              <div class="menu-item-title-wrapper">
+                <div class="menu-item-badges">
+                  <div class="badge-veg"><span class="badge-veg-dot"></span></div>
+                </div>
+                <h3 class="menu-item-title">Traditional Shahi Tukda</h3>
+              </div>
+              <span class="menu-item-price">₹149</span>
+            </div>
+            <p class="menu-item-desc">Golden-fried bread slices soaked in cardamom sugar syrup, topped with rich, thick saffron rabri and sliced pistachios.</p>
+          </div>
+          <div class="menu-item-footer">
+            <span class="menu-item-rating"><i class="fa-solid fa-star"></i> 4.9 (110+)</span>
+            <button class="menu-item-btn" onclick="window.open('https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon', '_blank')">Order Now</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Reservation Section -->
+  <section class="section-padding reservation-section" id="reservation">
+    <div class="reservation-bg">
+      <img src="assets/restaurant_interior.png" alt="Cozy Dining View" class="reservation-bg-img">
+      <div class="reservation-overlay"></div>
+    </div>
+    
+    <div class="container reservation-wrapper reveal">
+      <div class="reservation-card" id="bookingCard">
+        
+        <div class="reservation-card-header" id="bookingCardHeader">
+          <span class="section-badge" style="background: rgba(211, 30, 40, 0.25);">Seating Engine</span>
+          <h2 class="reservation-card-title">Book A Premium Table</h2>
+          <p class="reservation-card-subtitle">Enjoy premium family service. Avoid queues by reserving your spot beforehand.</p>
+        </div>
+        
+        <!-- Reservation Form -->
+        <form class="reservation-form" id="reservationForm">
+          <div class="reservation-form-grid">
+            <div class="form-group">
+              <label for="resName" class="form-label">Full Name *</label>
+              <input type="text" id="resName" class="form-input" placeholder="e.g. Himanshu Sharma" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="resPhone" class="form-label">Phone Number *</label>
+              <input type="tel" id="resPhone" class="form-input" placeholder="e.g. +91 98765 43210" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="resGuests" class="form-label">Number of Guests *</label>
+              <select id="resGuests" class="form-input" required>
+                <option value="" disabled selected>Select party size</option>
+                <option value="1">1 Person</option>
+                <option value="2">2 People</option>
+                <option value="3">3 People</option>
+                <option value="4">4 People</option>
+                <option value="5">5 People</option>
+                <option value="6">6+ People (Group)</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="resDate" class="form-label">Date *</label>
+              <select id="resDate" class="form-input" required>
+                <option value="" disabled selected>Select dining date</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="resTime" class="form-label">Time Slot *</label>
+              <select id="resTime" class="form-input" required>
+                <option value="" disabled selected>Select dining time slot</option>
+                <option value="12:00 PM - 01:30 PM">12:00 PM - 01:30 PM (Lunch)</option>
+                <option value="01:30 PM - 03:00 PM">01:30 PM - 03:00 PM (Lunch)</option>
+                <option value="03:00 PM - 04:30 PM">03:00 PM - 04:30 PM (High Tea)</option>
+                <option value="07:00 PM - 08:30 PM">07:00 PM - 08:30 PM (Dinner)</option>
+                <option value="08:30 PM - 10:00 PM">08:30 PM - 10:00 PM (Dinner)</option>
+                <option value="10:00 PM - 11:30 PM">10:00 PM - 11:30 PM (Late Dinner)</option>
+              </select>
+            </div>
+            
+            <div class="form-group">
+              <label for="resSeating" class="form-label">Seating Preference</label>
+              <select id="resSeating" class="form-input">
+                <option value="no-preference" selected>No Preference</option>
+                <option value="window">Window Seat</option>
+                <option value="cozy-booth">Cozy Booth</option>
+                <option value="quiet-corner">Quiet Corner</option>
+              </select>
+            </div>
+            
+            <div class="form-group form-group-full">
+              <label for="resRequests" class="form-label">Special Occasion / Requests</label>
+              <textarea id="resRequests" class="form-input" placeholder="e.g. Celebrating birthday, baby chair required, extra spicy preference..."></textarea>
+            </div>
+          </div>
+          
+          <div style="text-align: center;">
+            <button type="submit" class="btn btn-primary" id="submitBookingBtn" style="width: 100%; max-width: 350px;">
+              Confirm Seating <i class="fa-solid fa-calendar-check btn-icon"></i>
+            </button>
+          </div>
+        </form>
+        
+        <!-- Success Confirmation Message -->
+        <div class="booking-success-message" id="bookingSuccessMessage">
+          <div class="success-icon"><i class="fa-regular fa-circle-check"></i></div>
+          <h3 class="success-title text-gradient">Reservation Confirmed!</h3>
+          <p class="success-details">Your dining slot has been locked in SGF Sector 102, Gurgaon. Here is your digital reservation slip:</p>
+          <div class="location-info-card" id="successSummary" style="max-width: 500px; margin: 0 auto; text-align: left;">
+            <!-- Generated dynamically in JavaScript -->
+          </div>
+          <div style="margin-top: 30px;">
+            <button class="btn btn-secondary" onclick="location.reload();" id="newBookingBtn">Book Another Table</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section-padding" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-badge">Gurgaon Foodies</span>
+        <h2 class="section-title text-gradient">What Our Patrons Say</h2>
+        <p class="section-subtitle">Real feedback from local residents who make SGF their weekly vegetarian hotspot.</p>
+      </div>
+      
+      <div class="testimonials-wrapper reveal delay-1">
+        <button class="slider-btn slider-btn-prev" id="prevBtn" aria-label="Previous Review">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="slider-btn slider-btn-next" id="nextBtn" aria-label="Next Review">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        
+        <div class="slider-container">
+          <div class="testimonial-track" id="testimonialTrack">
+            
+            <!-- Slide 1 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card" id="reviewCard1">
+                <div class="testimonial-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"SGF is literally my family's favorite. Their Malai Chaap is absolute heaven - so buttery and soft, it just melts. Truly unmatched soy culinary work in Gurgaon."</p>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Rohan Malhotra</h4>
+                  <p>Sector 84 Resident, Zomato Gold Reviewer</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card" id="reviewCard2">
+                <div class="testimonial-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"Being a pure vegetarian, finding authentic charcoal smoky grills that are juicy can be tough. SGF nailed it! The Achari Chaap has that perfect local chatpata hit."</p>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Priyanka Sharma</h4>
+                  <p>Vatika Town Square Local</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="testimonial-slide">
+              <div class="testimonial-card" id="reviewCard3">
+                <div class="testimonial-quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"Outstanding service and a cozy modern design. The Special Diet Soya Roll is my post-workout meal. Excellent high-protein vegetarian food option."</p>
+                <div class="testimonial-stars">
+                  <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <div class="author-info">
+                  <h4>Vikram Aditya</h4>
+                  <p>Fitness Coach, Gurgaon</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+        
+        <div class="slider-dots" id="sliderDots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQs and Map Location -->
+  <section class="section-padding" id="faq">
+    <div class="container faq-map-grid">
+      
+      <div class="reveal">
+        <span class="section-badge">Got Questions?</span>
+        <h2 class="section-title text-gradient-red" style="font-size: 2.6rem; margin-bottom: 30px;">Frequently Asked Questions</h2>
+        
+        <div class="faq-list" id="faqList">
+          
+          <div class="faq-item" id="faqItem1">
+            <div class="faq-header">
+              <span class="faq-question">Is the entire menu 100% vegetarian?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes, absolutely. SGF is a certified 100% pure vegetarian restaurant chain. We do not use any animal products other than dairy (milk, butter, cheese, and cream) in our culinary recipes.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" id="faqItem2">
+            <div class="faq-header">
+              <span class="faq-question">Do you offer vegan or dairy-free options?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Soya chaap is inherently plant-based, but many of our signature gravies and marinades utilize butter or cream. Please notify our servers of your dietary preference, and we will gladly prepare your soya grills tossed in simple mustard oil or fresh lemon spices.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" id="faqItem3">
+            <div class="faq-header">
+              <span class="faq-question">Do you host small family gatherings or parties?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes! Our Sector 102 restaurant features custom booth seating designed for comfortable family dinners and small kitty parties. Please submit a request via our booking engine or contact our store directly for group discount options.
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item" id="faqItem4">
+            <div class="faq-header">
+              <span class="faq-question">Do you deliver to Sector 102 and nearby areas in Gurgaon?</span>
+              <i class="fa-solid fa-chevron-down faq-chevron"></i>
+            </div>
+            <div class="faq-body">
+              <div class="faq-content">
+                Yes. We serve our entire menu online through Swiggy, Zomato, and Magicpin. You can search for 'SGF Spice Grill Flame Sector 102' to order directly to your doorstep.
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      
+      <div class="map-wrapper reveal delay-1">
+        <div class="map-container" id="googleMap">
+          <!-- Google Maps Embed -->
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3505.0805361099684!2d76.9675200752834!3d28.479590675775837!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390d18d455555555%3A0x6d859b964923f66f!2sSatya%20The%20Hive!5e0!3m2!1sen!2sin!4v1719500000000!5m2!1sen!2sin" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade"
+            title="SGF Spice Grill Flame Location Map">
+          </iframe>
+        </div>
+        
+        <div class="location-info-card" id="locationDetails">
+          <div class="info-item">
+            <i class="fa-solid fa-location-dot info-icon"></i>
+            <div class="info-text">
+              <h4>Find Us At</h4>
+              <p>Shop G-118, Satya The Hive, Sector 102, Gurgaon, Haryana 122006</p>
+            </div>
+          </div>
+          
+          <div class="info-item">
+            <i class="fa-solid fa-clock info-icon"></i>
+            <div class="info-text">
+              <h4>Operating Hours</h4>
+              <p>Monday - Sunday: 11:30 AM to 11:00 PM</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <i class="fa-solid fa-phone info-icon"></i>
+            <div class="info-text">
+              <h4>Direct Call</h4>
+              <p>+91 99990 12345, +91 0124 456 7890</p>
+            </div>
+          </div>
+          
+          <div style="margin-top: 10px;">
+            <a href="https://www.google.com/maps/dir//SGF+-+Spice+Grill+Flame,+Satya+The+Hive,+Sector+102,+Gurgaon" target="_blank" class="btn btn-secondary" style="width: 100%; font-size: 0.9rem;" id="directionsBtn">
+              Get Directions <i class="fa-solid fa-diamond-turn-right btn-icon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- CTA Banner Section -->
+  <section class="section-padding" style="padding-top: 0;">
+    <div class="container reveal">
+      <div class="cta-banner" id="ctaBanner">
+        <div class="cta-content">
+          <h2 class="cta-title">Sizzling Aromas Await You</h2>
+          <p class="cta-desc">Indulge in a premium vegetarian culinary journey. Book a table tonight or order direct to experience flavor explosions.</p>
+          <div class="cta-btns">
+            <a href="#reservation" class="btn btn-primary" id="ctaBookBtn">
+              Book Table <i class="fa-solid fa-calendar-check btn-icon"></i>
+            </a>
+            <a href="https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon" target="_blank" class="btn btn-secondary" id="ctaOrderBtn">
+              Order Online <i class="fa-solid fa-motorcycle btn-icon"></i>
+            </a>
+            <a href="tel:+919999012345" class="btn btn-secondary" id="ctaCallBtn">
+              Call Store <i class="fa-solid fa-phone btn-icon"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-logo">
+        <div class="brand-name">
+          SGF
+          <span style="color: var(--primary);">Spice Grill Flame</span>
+        </div>
+        <p class="footer-desc">Gurgaon's flagship 100% vegetarian culinary kitchen. Innovators of gourmet Soya Chaap & Charcoal clay-oven grilling.</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-link" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-column">
+        <h3>Navigation</h3>
+        <ul class="footer-links">
+          <li><a href="#home" class="footer-link">Home</a></li>
+          <li><a href="#about" class="footer-link">Our Legacy</a></li>
+          <li><a href="#menu" class="footer-link">Signature Menu</a></li>
+          <li><a href="#testimonials" class="footer-link">Reviews</a></li>
+          <li><a href="#reservation" class="footer-link">Table Bookings</a></li>
+          <li><a href="https://www.zomato.com/ncr/sgf-spice-grill-flame-sector-102-gurgaon" target="_blank" class="footer-link">Order on Zomato</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Our Menu</h3>
+        <ul class="footer-links">
+          <li><a href="#menu" class="footer-link">Malai Chaap</a></li>
+          <li><a href="#menu" class="footer-link">Afghani Chaap</a></li>
+          <li><a href="#menu" class="footer-link">Achari Chaap</a></li>
+          <li><a href="#menu" class="footer-link">Soya Masala Gravy</a></li>
+          <li><a href="#menu" class="footer-link">Special Diet Rolls</a></li>
+          <li><a href="#menu" class="footer-link">Crunchy Kurkure Chaap</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h3>Newsletter</h3>
+        <p class="footer-desc" style="margin-bottom: 16px;">Subscribe to receive weekend dining discounts, chef special alerts, and priority reservation invitations.</p>
+        <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+          <div class="newsletter-input-group">
+            <input type="email" class="newsletter-input" placeholder="Your Email Address" required aria-label="Email address for newsletter">
+            <button type="submit" class="newsletter-btn" id="newsletterSubmitBtn"><i class="fa-solid fa-paper-plane"></i></button>
+          </div>
+          <span class="newsletter-desc">* We strictly respect your privacy. No spam.</span>
+        </form>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <div class="footer-copy" id="footerCopyright">
+        &copy; 2026 SGF Spice Grill Flame. All Rights Reserved. Designed to premium front-end standards.
+      </div>
+      <div class="footer-legal-links">
+        <a href="#" class="footer-legal-link">Privacy Policy</a>
+        <a href="#" class="footer-legal-link">Terms of Service</a>
+        <a href="#" class="footer-legal-link">Sitemap</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="index.js"></script>
+</body>
+</html>
